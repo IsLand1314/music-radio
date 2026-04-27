@@ -1,0 +1,24 @@
+{
+  "name": "@music-radio/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup src/index.ts --format esm --target node22 --out-dir dist",
+    "start": "node dist/index.js",
+    "test": "npm.cmd run build --workspace @music-radio/domain && tsc -p tsconfig.test.json && node .tmp-tests/apps/api/src/lib/music-source.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.1.0",
+    "@music-radio/domain": "file:../../packages/domain",
+    "fastify": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

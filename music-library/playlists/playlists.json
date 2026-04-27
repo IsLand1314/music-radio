@@ -1,0 +1,31 @@
+﻿{
+  "version": 1,
+  "source_defaults": {
+    "preferred_sources": ["local", "netease"],
+    "local_music_dir": "music-library"
+  },
+  "playlists": [
+    {
+      "key": "minimal-seed",
+      "name": "Minimal Seed",
+      "time_slot": "all-day",
+      "summary": "Reserved for workflow compatibility. Main runtime uses local-library metadata first.",
+      "moods": ["focused"],
+      "songs": [
+        {
+          "title": "placeholder-track",
+          "artist": "placeholder-artist",
+          "genre": "other",
+          "moods": ["focused"],
+          "energy": "medium",
+          "tags": ["workflow"],
+          "talking_points": "Reserved compatibility seed.",
+          "source_hints": {
+            "search_keyword": "placeholder-track placeholder-artist",
+            "preferred_sources": ["local", "netease"]
+          }
+        }
+      ]
+    }
+  ]
+}

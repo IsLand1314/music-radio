@@ -1,0 +1,390 @@
+﻿:root {
+  font-family: "Space Grotesk", "Noto Sans SC", "Segoe UI", sans-serif;
+  color: #1f1f1a;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 202, 87, 0.28), transparent 42%),
+    radial-gradient(circle at 80% 0%, rgba(80, 201, 171, 0.22), transparent 38%),
+    #f7f4ea;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: inherit;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+.radio-shell {
+  width: min(1240px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 22px 0 36px;
+}
+
+.hero-card,
+.panel,
+.overlay-panel {
+  border: 1px solid rgba(31, 31, 26, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 250, 0.84);
+  box-shadow: 0 20px 40px rgba(63, 57, 34, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.hero-card {
+  padding: 22px;
+  animation: rise 380ms ease;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: #6e6649;
+}
+
+.hero-card h1,
+.panel h2 {
+  margin: 8px 0 0;
+  font-family: "Outfit", "Noto Sans SC", sans-serif;
+}
+
+.hero-card h1 {
+  font-size: clamp(1.9rem, 4.4vw, 3rem);
+  line-height: 1.08;
+  color: #242313;
+}
+
+.hero-copy {
+  margin: 12px 0 0;
+  color: #4d4830;
+}
+
+.hero-meta {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-meta span,
+.chat-status,
+.playback-meta {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 0.82rem;
+}
+
+.hero-meta span {
+  background: rgba(31, 31, 26, 0.08);
+  color: #47412d;
+}
+
+.main-grid,
+.secondary-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.main-grid {
+  grid-template-columns: 1fr 0.95fr 1.05fr;
+}
+
+.secondary-grid {
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+.panel {
+  padding: 18px;
+  animation: rise 420ms ease;
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.panel-head h2 {
+  font-size: clamp(1.16rem, 2.4vw, 1.6rem);
+  color: #1d1c11;
+}
+
+.sub-copy {
+  margin: 6px 0 0;
+  color: #5f5a40;
+}
+
+.playback-meta {
+  margin-top: 14px;
+  background: rgba(80, 201, 171, 0.17);
+  color: #1f5f51;
+}
+
+.player-panel audio {
+  width: 100%;
+  margin-top: 14px;
+}
+
+.placeholder {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(31, 31, 26, 0.06);
+  color: #5a553c;
+}
+
+.mood-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.mood-chip,
+.ghost-button,
+.send-button {
+  border-radius: 999px;
+  border: 1px solid rgba(31, 31, 26, 0.14);
+  cursor: pointer;
+  padding: 9px 13px;
+  background: rgba(255, 255, 255, 0.66);
+  color: #2a2819;
+}
+
+.mood-chip.active {
+  background: rgba(255, 181, 60, 0.28);
+  border-color: rgba(195, 129, 26, 0.45);
+}
+
+.send-button {
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffc75b, #ff9f45);
+  border-color: rgba(173, 92, 12, 0.36);
+}
+
+.queue-list,
+.chat-log,
+.plan-list,
+.debug-list {
+  display: grid;
+  gap: 9px;
+}
+
+.queue-list {
+  max-height: 430px;
+  overflow: auto;
+}
+
+.queue-item {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  background: rgba(31, 31, 26, 0.05);
+  padding: 11px;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px;
+  text-align: left;
+}
+
+.queue-item.active {
+  border-color: rgba(30, 133, 110, 0.44);
+  background: rgba(80, 201, 171, 0.18);
+}
+
+.queue-index {
+  font-family: "JetBrains Mono", monospace;
+  color: #706a49;
+}
+
+.queue-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.queue-copy strong {
+  color: #201f14;
+}
+
+.queue-copy span {
+  color: #5b5640;
+}
+
+.debug-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #514c35;
+}
+
+.debug-item {
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: rgba(31, 31, 26, 0.05);
+}
+
+.debug-item p,
+.debug-item span,
+.debug-item strong {
+  display: block;
+}
+
+.chat-log {
+  max-height: 430px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.chat-bubble {
+  border-radius: 16px;
+  background: rgba(31, 31, 26, 0.05);
+  padding: 12px;
+}
+
+.chat-bubble.ai {
+  border-left: 4px solid rgba(44, 155, 133, 0.55);
+}
+
+.chat-bubble.user {
+  border-left: 4px solid rgba(212, 142, 39, 0.55);
+}
+
+.chat-bubble.system {
+  border-left: 4px solid rgba(140, 127, 98, 0.55);
+}
+
+.chat-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 7px;
+  font-size: 0.82rem;
+  color: #6b6448;
+}
+
+.chat-bubble p {
+  margin: 0;
+  color: #2e2b1b;
+}
+
+.chat-status {
+  margin-top: 8px;
+  background: rgba(31, 31, 26, 0.11);
+  color: #49442f;
+}
+
+.chat-composer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.chat-composer input {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(31, 31, 26, 0.14);
+  background: rgba(255, 255, 255, 0.8);
+  color: #252213;
+  padding: 12px 14px;
+}
+
+.quick-prompts {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plan-item {
+  border-radius: 14px;
+  background: rgba(31, 31, 26, 0.05);
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.slot {
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  color: #554f34;
+}
+
+.plan-item strong {
+  color: #242212;
+}
+
+.plan-item p {
+  margin: 5px 0 0;
+  color: #58533b;
+}
+
+.status-line {
+  margin: 10px 0 0;
+  color: #5d583f;
+}
+
+.status-line.error {
+  color: #af3926;
+}
+
+.overlay-panel {
+  margin-top: 14px;
+  padding: 13px 16px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1160px) {
+  .main-grid,
+  .secondary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .radio-shell {
+    width: min(100%, calc(100% - 16px));
+    padding: 14px 0 24px;
+  }
+
+  .hero-card,
+  .panel,
+  .overlay-panel {
+    border-radius: 20px;
+  }
+
+  .chat-composer,
+  .plan-item {
+    grid-template-columns: 1fr;
+  }
+}

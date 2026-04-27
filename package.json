@@ -1,0 +1,31 @@
+{
+  "name": "music-radio",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm.cmd run build:domain && concurrently \"npm.cmd run dev --workspace @music-radio/api\" \"npm.cmd run dev --workspace @music-radio/web\"",
+    "dev:full": "npm.cmd run build:domain && concurrently \"npm.cmd run music:proxy:stable\" \"npm.cmd run dev --workspace @music-radio/api\" \"npm.cmd run dev --workspace @music-radio/web\"",
+    "dev:web": "npm.cmd run dev --workspace @music-radio/web",
+    "dev:api": "npm.cmd run dev --workspace @music-radio/api",
+    "music:proxy": "npm.cmd run start --prefix NeteaseCloudMusicApi",
+    "music:proxy:dev": "npm.cmd run dev --prefix NeteaseCloudMusicApi",
+    "music:proxy:stable": "node NeteaseCloudMusicApi/app.js",
+    "build": "npm.cmd run build:domain && npm.cmd run build:api && npm.cmd run build:web",
+    "build:domain": "npm.cmd run build --workspace @music-radio/domain",
+    "build:api": "npm.cmd run build --workspace @music-radio/api",
+    "build:web": "npm.cmd run build --workspace @music-radio/web",
+    "typecheck": "npm.cmd run typecheck:domain && npm.cmd run typecheck:api && npm.cmd run typecheck:web",
+    "typecheck:domain": "npm.cmd run typecheck --workspace @music-radio/domain",
+    "typecheck:api": "npm.cmd run typecheck --workspace @music-radio/api",
+    "typecheck:web": "npm.cmd run typecheck --workspace @music-radio/web",
+    "start:api": "npm.cmd run start --workspace @music-radio/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "openai_compatible": {
+    "base_url": "https://api-inference.modelscope.cn/v1/",
+    "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "api_key_env": "OPENAI_API_KEY",
+    "api_key": "replace_with_real_key",
+    "provider_label": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "max_tokens": 512
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "./.tmp-tests",
+    "rootDir": "../.."
+  },
+  "include": [
+    "src/lib/music-source.ts",
+    "src/lib/music-source.test.ts"
+  ]
+}
