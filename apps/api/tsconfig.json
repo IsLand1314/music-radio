@@ -13,6 +13,8 @@
     ]
   },
   "include": [
-    "src"
+    "src/index.ts",
+    "src/core/**/*.ts",
+    "src/lib/env.ts"
   ]
 }

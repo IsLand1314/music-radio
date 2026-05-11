@@ -1,0 +1,517 @@
+{
+  "updated_at": "2026-04-30T04:34:07.755Z",
+  "messages": [
+    {
+      "role": "user",
+      "text": "播放三国恋",
+      "timestamp": "2026-04-30T01:29:09.353Z"
+    },
+    {
+      "role": "assistant",
+      "text": "好嘞，三国恋马上安排！这歌王巨星版确实带感，先把它置顶，后面的曲儿我也帮你理好了。",
+      "timestamp": "2026-04-30T01:29:12.456Z"
+    },
+    {
+      "role": "user",
+      "text": "谈谈你 AI 的底层模型",
+      "timestamp": "2026-04-30T01:29:35.628Z"
+    },
+    {
+      "role": "assistant",
+      "text": "哈，这可问住我了——其实我也搞不太清我底层的技术细节，就像你不会去问一个DJ他的音响是怎么造的一样。不过嘛，只要我放歌时你感觉对了，模型是什么都无所谓，对吧？当前阴天，给你放点轻音乐缓缓心情更好，不过你既然问了，我就假装自己很懂的样子——大概是“深度神经网络+变压模型”那一套，反正你听着舒服就行。",
+      "timestamp": "2026-04-30T01:29:39.980Z"
+    },
+    {
+      "role": "user",
+      "text": "介绍一下你自己",
+      "timestamp": "2026-04-30T01:30:31.936Z"
+    },
+    {
+      "role": "assistant",
+      "text": "我在，告诉我你想听的歌名或氛围，我会立刻重排队列。",
+      "timestamp": "2026-04-30T01:30:32.065Z"
+    },
+    {
+      "role": "user",
+      "text": "你叫什么",
+      "timestamp": "2026-04-30T01:30:53.188Z"
+    },
+    {
+      "role": "assistant",
+      "text": "我在，告诉我你想听的歌名或氛围，我会立刻重排队列。",
+      "timestamp": "2026-04-30T01:30:53.335Z"
+    },
+    {
+      "role": "user",
+      "text": "给我播放九九八十一",
+      "timestamp": "2026-04-30T01:33:18.356Z"
+    },
+    {
+      "role": "assistant",
+      "text": "我在，告诉我你想听的歌名或氛围，我会立刻重排队列。",
+      "timestamp": "2026-04-30T01:33:18.497Z"
+    },
+    {
+      "role": "user",
+      "text": "你好",
+      "timestamp": "2026-04-30T01:40:00.964Z"
+    },
+    {
+      "role": "assistant",
+      "text": "电台主持人已下线",
+      "timestamp": "2026-04-30T01:40:01.128Z"
+    },
+    {
+      "role": "user",
+      "text": "你好",
+      "timestamp": "2026-04-30T01:52:52.361Z"
+    },
+    {
+      "role": "assistant",
+      "text": "电台主持人已下线",
+      "timestamp": "2026-04-30T01:52:52.500Z"
+    },
+    {
+      "role": "user",
+      "text": "你好",
+      "timestamp": "2026-04-30T01:55:21.670Z"
+    },
+    {
+      "role": "assistant",
+      "text": "嘿，你好！今天天气阴阴的，但音乐总能带来点温暖。我们正在播放一些轻松的歌，比如周杰伦的《稻香》，希望你喜欢。",
+      "timestamp": "2026-04-30T01:55:33.026Z"
+    },
+    {
+      "role": "user",
+      "text": "播放九九八十一",
+      "timestamp": "2026-04-30T01:56:51.459Z"
+    },
+    {
+      "role": "assistant",
+      "text": "九九八十一已经在队列里了，马上为你播放！",
+      "timestamp": "2026-04-30T01:57:01.859Z"
+    },
+    {
+      "role": "user",
+      "text": "给我播放 sky blue",
+      "timestamp": "2026-04-30T03:56:53.433Z"
+    },
+    {
+      "role": "assistant",
+      "text": "好的，马上为你播放'Sky Blue'！队列里的歌稍后继续。",
+      "timestamp": "2026-04-30T03:57:07.233Z"
+    },
+    {
+      "role": "user",
+      "text": "播放周杰伦的歌曲",
+      "timestamp": "2026-04-30T04:01:02.131Z"
+    },
+    {
+      "role": "assistant",
+      "text": "好嘞，周杰伦的歌必须安排！先来首《稻香》，轻松点适合工作。后面我会把队列补满。",
+      "timestamp": "2026-04-30T04:01:26.230Z"
+    },
+    {
+      "role": "user",
+      "text": "播放布拉格广场",
+      "timestamp": "2026-04-30T04:03:43.933Z"
+    },
+    {
+      "role": "assistant",
+      "text": "嗨，Claudio在这儿！马上为你播放蔡依林和周杰伦的《布拉格广场》，经典版适合工作时段。队列里还有其他版本，稍后会继续补上。",
+      "timestamp": "2026-04-30T04:04:00.459Z"
+    },
+    {
+      "role": "user",
+      "text": "给我推荐一些歌",
+      "timestamp": "2026-04-30T04:27:32.234Z"
+    },
+    {
+      "role": "assistant",
+      "text": "嘿，工作时段来点轻松的音乐吧。推荐《安静》周杰伦或《岁月神偷》金玟岐，这些旋律舒缓，能帮你专注。",
+      "timestamp": "2026-04-30T04:27:52.650Z"
+    },
+    {
+      "role": "user",
+      "text": "推荐一下今天的每日歌单",
+      "timestamp": "2026-04-30T04:30:33.189Z"
+    },
+    {
+      "role": "assistant",
+      "text": "嘿，今天多云18度，工作时段，我推荐些安静的歌，像队列里周杰伦的《安静》那样，不打扰专注。我再加点类似的，保持氛围。",
+      "timestamp": "2026-04-30T04:30:59.647Z"
+    },
+    {
+      "role": "user",
+      "text": "我现在在做项目，有没有什么音乐推荐",
+      "timestamp": "2026-04-30T04:33:03.436Z"
+    },
+    {
+      "role": "assistant",
+      "text": "嘿，做项目的时候听点安静的音乐不错，我推荐一些钢琴曲或纯音乐，比如坂本龙一的作品，能帮你保持专注。",
+      "timestamp": "2026-04-30T04:33:23.922Z"
+    }
+  ],
+  "player": {
+    "queue": [
+      {
+        "track_id": "netease:1305905828",
+        "source": "netease",
+        "title": "坂本龙一《MERRY CHRISTMAS MR.LAWRENCE》",
+        "artist": "伍乐",
+        "album": "《伍乐》推荐超级好听的钢琴曲~",
+        "cover_url": "http://p4.music.126.net/iEtgvs2rcP4RPaYljByhpQ==/109951163130317060.jpg",
+        "duration_sec": 330,
+        "stream_url": "http://m7.music.126.net/20260430125841/136ff84e565e6724bc761d6b9e2a4eb0/ymusic/bcb6/ad1d/b089/fb4de419ff85a28889a021ef7efebb2c.mp3?vuutv=+fO8rbeXu5ZOQPvP6P8kzFlvHGMZLEAafHpw8jhlfMa87YMsGa5PeCPLvr7jQWpi/l2BajdforhVl4FA6fyELp0q+4d1cdN3XetJC3QZbhY=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1335679104",
+        "source": "netease",
+        "title": "Merry christmas Mr.Lawrence（圣诞快乐劳伦斯先生）（翻自 坂本龍一）",
+        "artist": "黎雨贤",
+        "album": "黎雨贤钢琴曲集Ⅲ",
+        "cover_url": "http://p4.music.126.net/16db8fpzqu_WkTZdt_NMHA==/109951163749398482.jpg",
+        "duration_sec": 325,
+        "stream_url": "http://m8.music.126.net/20260430125853/c9e88aa218d4c24e1daad58480161f2d/ymusic/9b6b/2d0c/4434/e734379faacb90b171bfc0c0323ef3a7.mp3?vuutv=dmgFIsgYPwVrfis1pys88rfJdin+p8fzhNWn8y4KqIhn+Ga0UJhcayHB+1wVX+kM+Zl8awCyzrU2/na+wcXFLlBTk+VE4NCORJFLszfKCeI=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1831629221",
+        "source": "netease",
+        "title": "坂本龙一【大师】",
+        "artist": "纯音乐",
+        "album": "缓解压力/轻音乐钢琴曲/放松情绪",
+        "cover_url": "http://p3.music.126.net/HxXcdY1iEkNZR6UDpuA5Hw==/109951165826474358.jpg",
+        "duration_sec": 142,
+        "stream_url": "http://m701.music.126.net/20260430125844/ad76846343237bfc65e256a647a8a5b7/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/8024542057/a2d7/1c48/6223/0157b838e555a1cd92b573d244c51d29.mp3?vuutv=TXWDSnBCrAHyUg46V8vcSFY5gy5/HYPGwbuiB5WG2kMmwrcT8/tTfBLLmPBF7Yjs6wWBENqu2gdWGg/PNdf77E5xECwhg0jfq56morR0NkE=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1831629874",
+        "source": "netease",
+        "title": "坂本龙一【大师】（轻音乐）",
+        "artist": "纯音乐",
+        "album": "缓解压力/轻音乐钢琴曲/放松情绪",
+        "cover_url": "http://p3.music.126.net/HxXcdY1iEkNZR6UDpuA5Hw==/109951165826474358.jpg",
+        "duration_sec": 142,
+        "stream_url": "http://m701.music.126.net/20260430125849/cab6cc00680d6967bd140bf844352bdd/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/8024533746/fd8c/252a/f1df/fe9772b51cf88356b482fbea776b870e.mp3?vuutv=gRFfxTxKNo/81VPxdXrfDS0lhLgdkP8l589NT3WD7hmPdshdmokJartPNZP0Ut1Xysxo7+kbgy8OAwb9F7dAaa4g6MgRhigCACpCt/6rY3M=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:2617279549",
+        "source": "netease",
+        "title": "坂本龍一-Merry Christmas Mr. Lawrence（钢琴片段）（Morishima陌野 remix）",
+        "artist": "Morishima陌野",
+        "album": "Morishima的钢琴曲集（翻弹）",
+        "cover_url": "http://p4.music.126.net/Nac5Hoi2Zo0ia9_Tj9zneQ==/109951169867249831.jpg",
+        "duration_sec": 52,
+        "stream_url": "http://m701.music.126.net/20260430125850/45ba4a3ccfb9a281b602d714f9d8cc38/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/45250265367/45b2/0d9b/9434/f17237ef2fa5ca9c0d4abc6d42f2edd5.mp3?vuutv=mJj9znyz5wBHGRaIqPmRmKGMvZcMK47i3olmNK0646QU+WZjIYSm/iNdp4cg1d95xRfrOmEngR9yYw9nkkGxwYp0cDNzjT3jM0baZpglNk4=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:2036065339",
+        "source": "netease",
+        "title": "Merry Christmas Mr. Lawrence - 坂本龍一",
+        "artist": "Tom李哲远",
+        "album": "超好听的影视剧钢琴曲",
+        "cover_url": "http://p3.music.126.net/1mCBOlkgZKcG4bTlYRRodQ==/109951167147979303.jpg",
+        "duration_sec": 251,
+        "stream_url": "http://m701.music.126.net/20260430125823/da148a5e040538817056bb640e129fb7/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/26415507969/1493/ce3a/ab84/03d3bb3ba01e94d654151f38ff3e01e2.mp3?vuutv=D22OpsQzq3W2C/+87XoNy6PtXE5Qb2I5kCCcfZKhvPwguUgO681Yr24qq7tzw9KIYuPAE64WBoTNfcujyy2KP0zG1B4YQOwUV2eXkw4kEPg=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:443070377",
+        "source": "netease",
+        "title": "Merry Christmas Mr. Lawrence Main Theme (From \"Merry Christmas Mr. Lawrence\")",
+        "artist": "坂本龍一 / Brussels Philharmonic",
+        "album": "Ryuichi Sakamoto - Music For Film",
+        "cover_url": "http://p3.music.126.net/XDu14l6k0aObvUs4nFFFGw==/18339853951789381.jpg",
+        "duration_sec": 362,
+        "stream_url": "http://m701.music.126.net/20260430125823/ad0835135abda6031ab68d3fbe2e6bef/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/63480440693/b677/424c/6037/da707dea238d039f3a1da1babe9688bb.mp3?vuutv=jrJkmi3sFnuQXwxKoqlF+T8pOyxzLh0es+5BUdaEayUVFvDDpVuLY0IhF9O1mELDz5Qj92uXDOYz5TKJHgEK+HKhlxDFiDCfN6tVWZan7w0=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:492999917",
+        "source": "netease",
+        "title": "Merry Christmas Mr. Lawrence",
+        "artist": "坂本龍一",
+        "album": "1996 (Re-Mastered)",
+        "cover_url": "http://p3.music.126.net/Jgil1KYoQG7FLZ6V8DtXcQ==/109951172071362685.jpg",
+        "duration_sec": 288,
+        "stream_url": "http://m801.music.126.net/20260430125901/461c6dd3885cdef35a047aa80b846491/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/44954432506/aeba/774a/b307/de9b189bd1b44cf417eedf8d9a08f25f.mp3?vuutv=9y9zKMpvA24CDft7EakgT1hQs4t8ZgjvQN2GyYMn/e1v1B5vuZrea726UpR7zeh1FwXJu8/rsYxixiMvUNr1pYrDcFnb+QaxH+PAF4576YQ=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:500014",
+        "source": "netease",
+        "title": "opus",
+        "artist": "坂本龍一",
+        "album": "BTTB",
+        "cover_url": "http://p3.music.126.net/23bM5re9Joy3CVQPzZbeZA==/19194174486198557.jpg",
+        "duration_sec": 265,
+        "stream_url": "http://m701.music.126.net/20260430125858/250a33f03f99bba1b2d1a6cf30c80e62/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/34540031144/e467/094c/7636/1fb0bcc6b64be7295e316af796eab5a9.mp3?vuutv=5A2+4P5KcZa6SteC5D55bWmhr+rAXmuRD+q/lZBxxprI1XY7WTLDZGlLrpN1sUp7TiQVwXhggkda1zD1T+1YPeEvIcErJaq3t1ftlH/rM5g=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:500071",
+        "source": "netease",
+        "title": "aqua",
+        "artist": "坂本龍一",
+        "album": "BTTB",
+        "cover_url": "http://p3.music.126.net/23bM5re9Joy3CVQPzZbeZA==/19194174486198557.jpg",
+        "duration_sec": 270,
+        "stream_url": "http://m701.music.126.net/20260430125823/cc0377727dafa631881d5e5ac3f8a869/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/36033852373/c92e/3c73/d8e2/e1066b7d0c14ba8f16282b240655be3c.mp3?vuutv=qJFgWxoNi9ulToMacE6kFfVqW8r8ZsIiL/EtpBsMylYzp+r2usZLSn9hK7993w5iWZ2wKcQ3jCmciQzLGPjl/3esZp7DI2YXiD3GLEWTZ2g=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:633079",
+        "source": "netease",
+        "title": "a life",
+        "artist": "大貫妙子 / 坂本龍一",
+        "album": "UTAU",
+        "cover_url": "http://p4.music.126.net/R24rJP_Z23q8Cwcwr_lh2w==/109951168227110740.jpg",
+        "duration_sec": 246,
+        "stream_url": "http://m801.music.126.net/20260430125823/1050903eade71e9e488b17e13d634110/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/23923388737/8c9d/50f9/0bef/90ffafc0ebaa7f85ac751c4fae48d198.mp3?vuutv=RAZRixNdfA575FvrkComGvk9tj4DMHXZOCVrtR4FIhdUr3ZkeBoF5OGlJDBW378/feSlwCTOumWs0tyRihECy1/0FyCygB7IXUMhzFsgqnA=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:28191836",
+        "source": "netease",
+        "title": "Merry Christmas Mr. Lawrence",
+        "artist": "坂本龍一 / Jaques Morelenbaum / Judy Kang",
+        "album": "THREE",
+        "cover_url": "http://p4.music.126.net/IiYz3klkS75rNffGDkHHCw==/109951172057518307.jpg",
+        "duration_sec": 335,
+        "stream_url": "http://m702.music.126.net/20260430125823/b6aaea08455be199a279aca610fcb3fe/jd-musicrep-ts/2415/6de6/4902/ad1266d3933543a41a73c513a07c6372.mp3?vuutv=kmQTg49eYcb2skiuiEKQbxdXQX2ET5M7B0XaL9wa0z1oY8q8ss7dUcbz1jo5CebkKXd6AYMAB8gdPlUxkz+r67Irbhu26EiPLNTNQTsizgU=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:437715323",
+        "source": "netease",
+        "title": "Merry Christmas Mr. Lawrence",
+        "artist": "坂本龍一",
+        "album": "Merry Christmas Mr. Lawrence (Original Motion Picture Soundtrack)",
+        "cover_url": "http://p4.music.126.net/PywoXPKK3AjseU0Wx9wdXw==/109951167267731534.jpg",
+        "duration_sec": 276,
+        "stream_url": "http://m802.music.126.net/20260430125823/61432ed6f89d07006bac4479f7007f39/jd-musicrep-ts/7b8b/44d7/0b25/ac836c5b02627433d385f8703bbc31f9.mp3?vuutv=B3twe9WLYfgOCLSD7UEnaVNanN7tQrPSFEgA6cd686yL4KNR1lS7eXAWrQgsgQyigHwvRiqeEtP4TEa6E3Z6ZrEkqeLMqnonqSexkDIcgfQ=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:28191828",
+        "source": "netease",
+        "title": "Happy End",
+        "artist": "坂本龍一 / Jaques Morelenbaum / Judy Kang",
+        "album": "THREE",
+        "cover_url": "http://p4.music.126.net/IiYz3klkS75rNffGDkHHCw==/109951172057518307.jpg",
+        "duration_sec": 323,
+        "stream_url": "http://m802.music.126.net/20260430125823/d8b1f5762645e41bf75453734808e695/jd-musicrep-ts/0cef/7724/4535/0c1bca4f3013a7de2f4bcd51f26d3573.mp3?vuutv=KYvHe8t6Hv5/aF5asfIOAwCYufzVBjbgjDEBudgIvXxI8pQwHym1gJgcbeZYCsHYRQLj26KPqBQiRZoAXNzkiUF0uwOSJLx5T/UyqjcS0TA=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1912593417",
+        "source": "netease",
+        "title": "Ieta",
+        "artist": "坂本龍一",
+        "album": "Ieta",
+        "cover_url": "http://p3.music.126.net/foLDBaz8JLoigJW0i1SMWA==/109951166940281420.jpg",
+        "duration_sec": 199,
+        "stream_url": "http://m702.music.126.net/20260430125823/ce94aaba62e31aaf3a279a423073b23a/jd-musicrep-ts/2d4c/7513/f1da/253f928b186838bf38b5d12ce6cb9b18.mp3?vuutv=XNeVdK3jBvdqeA1PH3XN/VNg8RpWN+RKPbzTwQitUnnB9IsLsvpcd0/FpwNTgcQlvD1CZZuWabvfet6+x/yKI/WM5OppmHnW4icJb5VUMuM=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:5059150",
+        "source": "netease",
+        "title": "The Last Emperor (Theme)",
+        "artist": "坂本龍一",
+        "album": "The Last Emperor Original Soundtrack",
+        "cover_url": "http://p3.music.126.net/A_vEoMomrAcVh-Z9EyFKWw==/109951166052246931.jpg",
+        "duration_sec": 353,
+        "stream_url": "http://m802.music.126.net/20260430125823/d4702d0e8b7b8b6ef6c22a18ce3d9b18/jd-musicrep-ts/f30e/a849/baa4/74fac3033eccd019a0e355733348a839.mp3?vuutv=3KewB+6YgBGwWgOtBm14gsJAwqYklshFNKvRZQTE47879i7FHFhufBtI/q/8cmrTE2xrGOKQV22R70JTFmeOmyKDuAAfSpdzvRcbb4J4wCo=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1982926993",
+        "source": "netease",
+        "title": "4 Klavierstücke, Op. 119:No. 1 in B Minor, Intermezzo. Adagio",
+        "artist": "Glenn Gould",
+        "album": "グレン・グールド 坂本龍一セレクション [完全盤]",
+        "cover_url": "http://p4.music.126.net/m1i9mgaCa8bObpOeeWNoDA==/109951167893265677.jpg",
+        "duration_sec": 145,
+        "stream_url": "http://m802.music.126.net/20260430125823/98532fe7d6ef59e7fc8fcd3dd54cdd3c/jd-musicrep-ts/01ae/a71c/fb7c/2ac580f2e76c1a06dd6de49e84cf8f21.mp3?vuutv=YslHIrjG0lqPKJjrpOVqhu7LXGkP3DIRVQxm2GYFtbTkYIJ25kS4W7wUYMDKbOFb5fwQR/yENACoGYwoBKd6YzkoA0FTBlxHeI5fCgjh8+0=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1355947220",
+        "source": "netease",
+        "title": "四手のための6つのピアノ曲 IV-アンダンテ",
+        "artist": "高橋悠治 / 坂本龍一",
+        "album": "新ウィーン楽派ピアノ作品集",
+        "cover_url": "http://p3.music.126.net/Hm4aAB9fFlqikn-xHf4rRQ==/109951163968103094.jpg",
+        "duration_sec": 94,
+        "stream_url": "http://m802.music.126.net/20260430125823/caa6241b845628f0af56365b8ce2712d/jd-musicrep-ts/7649/edd3/02e6/3aa83a81f370e26993a3627f7a3ec496.mp3?vuutv=aiEQbouC7IWcO3s5h2I+RDfYot1XwPRKN9vEJ0lEm4cap6Jf5Iifft0c1tQqBcnpLWhvmwBmZHuDAsxLBHDxYeOqxC3YI94Dwt2z9HnCCk0=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1355947216",
+        "source": "netease",
+        "title": "四手のための6つのピアノ曲 I-アンダンテ・グラツィオーソ",
+        "artist": "高橋悠治 / 坂本龍一",
+        "album": "新ウィーン楽派ピアノ作品集",
+        "cover_url": "http://p3.music.126.net/Hm4aAB9fFlqikn-xHf4rRQ==/109951163968103094.jpg",
+        "duration_sec": 24,
+        "stream_url": "http://m8.music.126.net/20260430125823/9d7d7f4a105d23efca1d5170618b3387/ymusic/ts/free/3ab4a9771f90230299982eb2de462994.mp3?vuutv=NEeuQPJyGHSV65LRPRDb+BeBxYOnw72Kyyv+fhNnDw7+3VeFgskhnnwqUFv/ZYd24mZa8fidTzWhtdMiLM5yDe6HDesCTCrYVHi4UArJLYo=",
+        "playable": true
+      },
+      {
+        "track_id": "netease:1355947219",
+        "source": "netease",
+        "title": "四手のための6つのピアノ曲 III-速く",
+        "artist": "高橋悠治 / 坂本龍一",
+        "album": "新ウィーン楽派ピアノ作品集",
+        "cover_url": "http://p3.music.126.net/Hm4aAB9fFlqikn-xHf4rRQ==/109951163968103094.jpg",
+        "duration_sec": 33,
+        "stream_url": "http://m702.music.126.net/20260430125823/953608e48af78f158828d9c302f52012/jd-musicrep-ts/ad47/d185/8235/ba3ae86fd46b90bc32354c2054d6b941.mp3?vuutv=yVzbp9kiXLJ3zzHLhpqINm2aVFl4KEmRAbnGtrwxb1a8lKeLYWclmvZJEWs2sxbnUwWqkZU5u7QBmaXm2w1EMz8XTfsH9ghC+3HuW1iEAPs=",
+        "playable": true
+      }
+    ],
+    "current_index": 7,
+    "is_playing": true,
+    "updated_at": "2026-04-30T04:34:01.363Z",
+    "last_message": "queue rebuilt by query: 坂本龙一 钢琴曲"
+  },
+  "prefs": {
+    "last_query": "我现在在做项目，有没有什么音乐推荐"
+  },
+  "plan": {
+    "generated_at": "2026-04-30T04:34:07.755Z",
+    "weather": {
+      "condition": "多云",
+      "temperature_c": 23,
+      "location": "重庆 两江新区",
+      "provider": "amap",
+      "updated_at": "2026-04-30T04:34:07.754Z"
+    },
+    "schedule": {
+      "summary": "白天工作时段，优先专注与低干扰播放",
+      "next_event": "18:30 下班通勤切换能量曲目",
+      "provider": "local_scheduler",
+      "updated_at": "2026-04-30T04:34:07.406Z"
+    },
+    "blocks": [
+      {
+        "id": "morning",
+        "title": "晨间起势",
+        "window": "07:00-10:00",
+        "summary": "重庆 两江新区 早段先做低门槛唤醒，整体维持中能量；当前天气 多云，适合均衡推进的一日编排。",
+        "actions": [
+          "say",
+          "play",
+          "segue"
+        ],
+        "tracks": [
+          {
+            "track_id": "netease:1305905828",
+            "title": "坂本龙一《MERRY CHRISTMAS MR.LAWRENCE》",
+            "artist": "伍乐"
+          },
+          {
+            "track_id": "netease:1335679104",
+            "title": "Merry christmas Mr.Lawrence（圣诞快乐劳伦斯先生）（翻自 坂本龍一）",
+            "artist": "黎雨贤"
+          },
+          {
+            "track_id": "netease:1831629221",
+            "title": "坂本龙一【大师】",
+            "artist": "纯音乐"
+          },
+          {
+            "track_id": "netease:1831629874",
+            "title": "坂本龙一【大师】（轻音乐）",
+            "artist": "纯音乐"
+          },
+          {
+            "track_id": "netease:2617279549",
+            "title": "坂本龍一-Merry Christmas Mr. Lawrence（钢琴片段）（Morishima陌野 remix）",
+            "artist": "Morishima陌野"
+          }
+        ]
+      },
+      {
+        "id": "daytime",
+        "title": "白天专注",
+        "window": "10:00-18:00",
+        "summary": "围绕平衡推进白天听感，压低打扰，按当前天气持续稳定输出。",
+        "actions": [
+          "say",
+          "play"
+        ],
+        "tracks": [
+          {
+            "track_id": "netease:2036065339",
+            "title": "Merry Christmas Mr. Lawrence - 坂本龍一",
+            "artist": "Tom李哲远"
+          },
+          {
+            "track_id": "netease:443070377",
+            "title": "Merry Christmas Mr. Lawrence Main Theme (From \"Merry Christmas Mr. Lawrence\")",
+            "artist": "坂本龍一 / Brussels Philharmonic"
+          },
+          {
+            "track_id": "netease:492999917",
+            "title": "Merry Christmas Mr. Lawrence",
+            "artist": "坂本龍一"
+          },
+          {
+            "track_id": "netease:500014",
+            "title": "opus",
+            "artist": "坂本龍一"
+          },
+          {
+            "track_id": "netease:500071",
+            "title": "aqua",
+            "artist": "坂本龍一"
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "title": "夜间回落",
+        "window": "18:00-23:30",
+        "summary": "结合重庆 两江新区晚间体感做情绪收束，逐步从中能量切到放松沉浸，保持顺滑衔接。",
+        "actions": [
+          "say",
+          "play",
+          "segue"
+        ],
+        "tracks": [
+          {
+            "track_id": "netease:633079",
+            "title": "a life",
+            "artist": "大貫妙子 / 坂本龍一"
+          },
+          {
+            "track_id": "netease:28191836",
+            "title": "Merry Christmas Mr. Lawrence",
+            "artist": "坂本龍一 / Jaques Morelenbaum / Judy Kang"
+          },
+          {
+            "track_id": "netease:437715323",
+            "title": "Merry Christmas Mr. Lawrence",
+            "artist": "坂本龍一"
+          },
+          {
+            "track_id": "netease:28191828",
+            "title": "Happy End",
+            "artist": "坂本龍一 / Jaques Morelenbaum / Judy Kang"
+          },
+          {
+            "track_id": "netease:1912593417",
+            "title": "Ieta",
+            "artist": "坂本龍一"
+          }
+        ]
+      }
+    ]
+  }
+}
